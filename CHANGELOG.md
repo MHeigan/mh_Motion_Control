@@ -1,5 +1,43 @@
 # Changelog -- mh_Motion_Control
 
+## 1.2.0 -- December 2026
+
+Shoot without a USB cable to the camera.
+
+### New
+- Camera: edelkrone shutter cable, on the TURNTABLE, MOTION, PANORAMA and FOCUS
+  STACK tabs. The units fire the camera through a shutter release cable plugged
+  into their camera port (on a linked rig, the pan head's or the slider's); the
+  photos stay on the camera's card. CHECK takes a test photo, and After each
+  photo sets the time for the exposure and for the camera to save it.
+- File -> Import Card Photos: matches the photos on the card (or copied from
+  it) to their shots by the time they were taken -- the camera's clock may be
+  set differently from the PC's -- and copies them into the session under the
+  run's names. The logs and sidecars name them, backlit photos go to backlit,
+  and a panorama's PTGui and Hugin projects are written again. A shot the
+  camera did not take is named; the others still match their own photos.
+- PHOTOGRAMMETRY says when a session's photos are still on the card.
+
+### Improved
+- The window opens cleanly: it fades in once it is ready, without a white
+  flash or a small window showing first.
+- Each Use as role belongs to one HeadONE: choosing a role another head has
+  swaps the two, so every connected head is used.
+
+## 1.1.1 -- December 2026
+
+A small update with polish for focus stacking, turntable rings and camera
+messages.
+
+### Improved
+- FOCUS STACK is ready the moment the slider connects: START FOCUS STACK,
+  RESUME and the near / far buttons are available straight away, and the plan
+  updates whenever units connect or disconnect.
+- TURNTABLE: the CHECK RINGS button names the right ring from the start, with
+  any number of rings.
+- When the camera does not deliver a photo, the message now says so plainly and
+  suggests checking the camera battery first.
+
 ## 1.1.0 -- November 2026
 
 The first public release. mh_Motion_Control turns edelkrone HeadONE and SliderONE units
