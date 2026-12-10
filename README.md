@@ -1,4 +1,4 @@
-# mh_Motion_Control v1.2.0
+# mh_Motion_Control v1.2.1
 
 Motion-controlled image capture built around edelkrone's compact ONE series
 (HeadONE and SliderONE) on Windows -- turntable capture, photogrammetry,
@@ -10,7 +10,7 @@ all; the computer does the planning, the measuring and the logging.
 
 ## Download
 
-**[Download the latest release](https://github.com/MHeigan/mh_Motion_Control/releases/latest)** -- `mh_Motion_Control_v1_2_0.zip`,
+**[Download the latest release](https://github.com/MHeigan/mh_Motion_Control/releases/latest)** -- `mh_Motion_Control_v1_2_1.zip`,
 with the User Manual, the Quick Start and the COLMAP Guide inside. Unzip
 anywhere and run the exe; no installer is needed.
 
@@ -60,8 +60,10 @@ anywhere and run the exe; no installer is needed.
   MOVE BY / MOVE TO, and the six stored positions (P1-P6) shared with the
   phone app. RIG CONTROL (Ctrl+J) keeps the joysticks, P1-P6 and STOP in a
   small window over every tab.
-- **Any camera** -- Nikon and Canon over USB through digiCamControl, any
-  brand through its maker's tethering software (watch folder), or no USB cable
+- **Any camera** -- Nikon and Canon over USB through digiCamControl or
+  mh_Tether (the free companion app, with a histogram, focus peaking and zebra
+  on every photo), any brand through its maker's tethering software (watch
+  folder), or no USB cable
   at all: the units fire the camera through a shutter release cable from their
   camera port, and File -> Import Card Photos puts the photos in place from the
   card afterwards.
@@ -81,10 +83,10 @@ The release zip holds:
 
 | File | |
 |---|---|
-| `mh_Motion_Control_Win_x64_v1_2_0.exe` | the program -- unzip and double-click |
-| `mh_Motion_Control_v1_2_0_User_Manual.pdf` | user manual |
-| `mh_Motion_Control_v1_2_0_Quick_Start.pdf` | quick start: each workflow in a few steps |
-| `mh_Motion_Control_v1_2_0_COLMAP_Guide.pdf` | COLMAP guide: from a turntable capture to a point cloud |
+| `mh_Motion_Control_Win_x64_v1_2_1.exe` | the program -- unzip and double-click |
+| `mh_Motion_Control_v1_2_1_User_Manual.pdf` | user manual |
+| `mh_Motion_Control_v1_2_1_Quick_Start.pdf` | quick start: each workflow in a few steps |
+| `mh_Motion_Control_v1_2_1_COLMAP_Guide.pdf` | COLMAP guide: from a turntable capture to a point cloud |
 | `License_Agreement.pdf`, `License.txt` | licence terms |
 | `README.txt` | quick start |
 | `THIRD_PARTY_NOTICES.txt` | open-source notices |
@@ -111,7 +113,7 @@ No installer, Python or other software is needed.
 | Windows | 10 or 11, 64-bit |
 | Bluetooth | Bluetooth LE -- built in, or a USB adapter |
 | edelkrone gear | HeadONE (Turntable Module or Tilt Module) and / or SliderONE |
-| Camera (optional) | Nikon / Canon over USB via digiCamControl (free), any brand via its own tethering software, or a shutter release cable from a unit's camera port (photos stay on the card) |
+| Camera (optional) | Nikon / Canon over USB via digiCamControl or mh_Tether (both free), any brand via its own tethering software, or a shutter release cable from a unit's camera port (photos stay on the card) |
 | Screen | 1920 x 1080 or larger |
 
 ## Supported formats
