@@ -1,5 +1,40 @@
 # Changelog -- mh_Motion_Control
 
+## 1.2.1 -- December 2026
+
+A new camera choice, mh_Tether, and RESHOOT LAST.
+
+### New
+- Camera: mh_Tether, on the TURNTABLE, MOTION, PANORAMA and FOCUS STACK tabs.
+  mh_Tether, the free companion app, fires Nikon and Canon EOS cameras over USB
+  and shows every photo with a histogram, focus peaking, zebra and clipping,
+  while this tool runs the rig; each photo comes back for the preview, logs,
+  sidecars and exports as before. It also steps the shutter for HDR panoramas.
+  CHECK and START open mh_Tether when it isn't running (the first time, it may
+  ask where mh_Tether is). Help -> Get mh_Tether opens the tools page.
+- RESHOOT LAST, beside STOP (or right-click the newest photo): during a run, the
+  rig goes back to the last photo's position and takes it again. The photo, its
+  log row, its XMP sidecar, its thumbnail and a panorama's project entries are
+  put in place of the first one, which is kept in a replaced folder; then the
+  run carries on. Works on TURNTABLE, PANORAMA (the whole bracket), FOCUS STACK
+  and MOTION in stop motion or a step timelapse, also while a run waits for
+  CONTINUE. With the shutter cable, Import Card Photos uses the newer photo.
+- Help -> How do I... -> See a histogram, focus peaking and zebra on every
+  photo (mh_Tether).
+
+### Improved
+- Check for Updates at Start now looks at every start and reports a new release
+  straight away, also when it is published later the same day. Ticking the
+  option checks at once; a new version is shown again at most once a day.
+- Faster replies from digiCamControl on many Windows PCs.
+- Gentler on digiCamControl: while a photo arrives, it is watched for in the
+  folder and digiCamControl is asked far less often, which keeps digiCamControl
+  running through long sessions.
+- Copes with an occasional unreadable reply from digiCamControl: settings are
+  asked again, and a photo whose confirmation could not be read is still waited
+  for.
+- A photo is only taken as the new one when it really is.
+
 ## 1.2.0 -- December 2026
 
 Shoot without a USB cable to the camera.
