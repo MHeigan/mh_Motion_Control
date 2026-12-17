@@ -1,4 +1,4 @@
-# mh_Motion_Control v1.2.1
+# mh_Motion_Control v1.2.2
 
 Motion-controlled image capture built around edelkrone's compact ONE series
 (HeadONE and SliderONE) on Windows -- turntable capture, photogrammetry,
@@ -10,7 +10,7 @@ all; the computer does the planning, the measuring and the logging.
 
 ## Download
 
-**[Download the latest release](https://github.com/MHeigan/mh_Motion_Control/releases/latest)** -- `mh_Motion_Control_v1_2_1.zip`,
+**[Download the latest release](https://github.com/MHeigan/mh_Motion_Control/releases/latest)** -- `mh_Motion_Control_v1_2_2.zip`,
 with the User Manual, the Quick Start and the COLMAP Guide inside. Unzip
 anywhere and run the exe; no installer is needed.
 
@@ -54,6 +54,9 @@ anywhere and run the exe; no installer is needed.
 - **Tilt limits** -- set once by hand with the real lens and cable; the
   joystick, MOVE BY and the panorama rows stay inside them, and the tilt
   reads as camera pitch (+ up, - down).
+- **Battery changes** -- the tool notices when a HeadONE was switched off: one
+  click sets the level again, and MOTION keys, a stopped capture or a stopped
+  panorama carry on where they were.
 - **Precision Tuning** -- a short automatic routine learns how your gear
   moves, so every move afterwards is as precise as your rig allows.
 - **Manual control** -- joysticks with axis lock, live position readouts,
@@ -83,10 +86,10 @@ The release zip holds:
 
 | File | |
 |---|---|
-| `mh_Motion_Control_Win_x64_v1_2_1.exe` | the program -- unzip and double-click |
-| `mh_Motion_Control_v1_2_1_User_Manual.pdf` | user manual |
-| `mh_Motion_Control_v1_2_1_Quick_Start.pdf` | quick start: each workflow in a few steps |
-| `mh_Motion_Control_v1_2_1_COLMAP_Guide.pdf` | COLMAP guide: from a turntable capture to a point cloud |
+| `mh_Motion_Control_Win_x64_v1_2_2.exe` | the program -- unzip and double-click |
+| `mh_Motion_Control_v1_2_2_User_Manual.pdf` | user manual |
+| `mh_Motion_Control_v1_2_2_Quick_Start.pdf` | quick start: each workflow in a few steps |
+| `mh_Motion_Control_v1_2_2_COLMAP_Guide.pdf` | COLMAP guide: from a turntable capture to a point cloud |
 | `License_Agreement.pdf`, `License.txt` | licence terms |
 | `README.txt` | quick start |
 | `THIRD_PARTY_NOTICES.txt` | open-source notices |
@@ -101,7 +104,8 @@ No installer, Python or other software is needed.
    first (or switch the phone's Bluetooth off).
 2. **CONTROL** tab: tick the units you want and press **CONNECT**. On a
    HeadONE card set *Use as* to Turntable, Pan or Tilt.
-3. With a tilt head, set the **tilt limits** (SET LIMITS... in the TILT row).
+3. With a tilt head, set the **tilt limits** -- level, lowest and highest (SET
+   LIMITS... in the TILT row; after a battery change only the level).
 4. **PRECISION TUNING** tab: **TUNE MY GEAR** (recommended, once per set-up).
 5. **TURNTABLE**, **MOTION**, **PANORAMA** or **FOCUS STACK**: set up and press **START**. For
    photogrammetry, start from **PLAN A CAPTURE** on the **PHOTOGRAMMETRY** tab.
@@ -112,7 +116,7 @@ No installer, Python or other software is needed.
 |---|---|
 | Windows | 10 or 11, 64-bit |
 | Bluetooth | Bluetooth LE -- built in, or a USB adapter |
-| edelkrone gear | HeadONE (Turntable Module or Tilt Module) and / or SliderONE |
+| edelkrone gear | HeadONE (Turntable Module or Tilt Module) and / or SliderONE, with the current firmware from the edelkrone app |
 | Camera (optional) | Nikon / Canon over USB via digiCamControl or mh_Tether (both free), any brand via its own tethering software, or a shutter release cable from a unit's camera port (photos stay on the card) |
 | Screen | 1920 x 1080 or larger |
 
