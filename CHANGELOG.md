@@ -1,5 +1,16 @@
 # Changelog -- mh_Motion_Control
 
+## 1.2.3 -- December 2026
+
+A clearer start when the units are still linked from before.
+
+### Improved
+- When the program is opened again while the units are still linked, the log
+  explains the greyed-out tilt head and slider cards (VIA the pan head): press
+  CONNECT and the rig connects through the pan head, every axis included, with
+  no battery change.
+- Help -> How do I... -> Get started says the same.
+
 ## 1.2.2 -- December 2026
 
 Works with HeadONE firmware 1.10, and carries on after a battery change.

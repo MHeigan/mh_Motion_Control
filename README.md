@@ -1,4 +1,4 @@
-# mh_Motion_Control v1.2.2
+# mh_Motion_Control v1.2.3
 
 Motion-controlled image capture built around edelkrone's compact ONE series
 (HeadONE and SliderONE) on Windows -- turntable capture, photogrammetry,
@@ -10,7 +10,7 @@ all; the computer does the planning, the measuring and the logging.
 
 ## Download
 
-**[Download the latest release](https://github.com/MHeigan/mh_Motion_Control/releases/latest)** -- `mh_Motion_Control_v1_2_2.zip`,
+**[Download the latest release](https://github.com/MHeigan/mh_Motion_Control/releases/latest)** -- `mh_Motion_Control_v1_2_3.zip`,
 with the User Manual, the Quick Start and the COLMAP Guide inside. Unzip
 anywhere and run the exe; no installer is needed.
 
@@ -86,10 +86,10 @@ The release zip holds:
 
 | File | |
 |---|---|
-| `mh_Motion_Control_Win_x64_v1_2_2.exe` | the program -- unzip and double-click |
-| `mh_Motion_Control_v1_2_2_User_Manual.pdf` | user manual |
-| `mh_Motion_Control_v1_2_2_Quick_Start.pdf` | quick start: each workflow in a few steps |
-| `mh_Motion_Control_v1_2_2_COLMAP_Guide.pdf` | COLMAP guide: from a turntable capture to a point cloud |
+| `mh_Motion_Control_Win_x64_v1_2_3.exe` | the program -- unzip and double-click |
+| `mh_Motion_Control_v1_2_3_User_Manual.pdf` | user manual |
+| `mh_Motion_Control_v1_2_3_Quick_Start.pdf` | quick start: each workflow in a few steps |
+| `mh_Motion_Control_v1_2_3_COLMAP_Guide.pdf` | COLMAP guide: from a turntable capture to a point cloud |
 | `License_Agreement.pdf`, `License.txt` | licence terms |
 | `README.txt` | quick start |
 | `THIRD_PARTY_NOTICES.txt` | open-source notices |
