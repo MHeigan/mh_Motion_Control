@@ -1,5 +1,23 @@
 # Changelog -- mh_Motion_Control
 
+## 1.2.4 -- December 2026
+
+Clearer tilt limits, for a camera facing either way.
+
+### Improved
+- SET LIMITS shows when to hold the camera still and when each limit is set.
+  If the camera moves during a reading, the earlier limit is kept and the
+  window asks for it again.
+- The tilt limits are not changed while a move is running.
+
+### New
+- The tilt mount has no front: CAMERA TURNED ROUND, in SET LIMITS..., sets up
+  and down for a camera that faces the other way. A lowest or highest tilt that
+  turns up and down round from before asks whether the camera was turned round.
+- MOTION keys, a stopped capture and a stopped panorama with tilt angles from
+  before the camera was turned round are marked to be set again.
+- P1-P6 stored before the camera was turned round ask before the rig goes there.
+
 ## 1.2.3 -- December 2026
 
 A clearer start when the units are still linked from before.
